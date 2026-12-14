@@ -13,23 +13,20 @@ Sou estudante de Ciência da Computação, interessada em desenvolvimento de sof
 - 📚 Conhecimentos em programação, algoritmos e banco de dados.
 - 🚀 Sempre buscando aprimorar minhas habilidades técnicas.
 
+
 ## 🛠️ Linguagens e tecnologias
 
-- Java
-- Python
-- C
-- C++
-- JavaScript
-- HTML5
-- CSS3
-- SQL
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,c,cpp,js,html,css" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+</p>
 
 ## 🔧 Ferramentas
 
-- Visual Studio Code
-- IntelliJ IDEA
-- Git
-- GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=vscode,idea,git,github" />
+</p>
+
 
 ## 📚 Conhecimentos acadêmicos
 
